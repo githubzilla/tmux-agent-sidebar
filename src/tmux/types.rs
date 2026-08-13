@@ -2,6 +2,7 @@ pub const CLAUDE_AGENT: &str = "claude";
 pub const CODEX_AGENT: &str = "codex";
 pub const OPENCODE_AGENT: &str = "opencode";
 pub const HERMES_AGENT: &str = "hermes";
+pub const PI_AGENT: &str = "pi";
 
 #[derive(Debug, Clone)]
 pub struct PaneInfo {
@@ -94,6 +95,7 @@ pub enum AgentType {
     Codex,
     OpenCode,
     Hermes,
+    Pi,
     #[allow(dead_code)]
     Unknown,
 }
@@ -122,6 +124,7 @@ impl AgentType {
             CODEX_AGENT => Some(Self::Codex),
             OPENCODE_AGENT => Some(Self::OpenCode),
             HERMES_AGENT => Some(Self::Hermes),
+            PI_AGENT => Some(Self::Pi),
             _ => None,
         }
     }
@@ -132,6 +135,7 @@ impl AgentType {
             Self::Codex => CODEX_AGENT,
             Self::OpenCode => OPENCODE_AGENT,
             Self::Hermes => HERMES_AGENT,
+            Self::Pi => PI_AGENT,
             Self::Unknown => "unknown",
         }
     }
@@ -214,6 +218,7 @@ mod tests {
         assert_eq!(AgentType::Codex.label(), "codex");
         assert_eq!(AgentType::OpenCode.label(), "opencode");
         assert_eq!(AgentType::Hermes.label(), "hermes");
+        assert_eq!(AgentType::Pi.label(), "pi");
         assert_eq!(AgentType::Unknown.label(), "unknown");
     }
 
@@ -223,6 +228,7 @@ mod tests {
         assert_eq!(AgentType::Codex.as_str(), CODEX_AGENT);
         assert_eq!(AgentType::OpenCode.as_str(), OPENCODE_AGENT);
         assert_eq!(AgentType::Hermes.as_str(), HERMES_AGENT);
+        assert_eq!(AgentType::Pi.as_str(), PI_AGENT);
     }
 
     #[test]

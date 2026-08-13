@@ -56,6 +56,7 @@ Most options must be set **before** loading the plugin in your `tmux.conf`. Colo
 | `@sidebar_color_agent_codex`    | `141`&nbsp;(purple)     | Codex brand color    |
 | `@sidebar_color_agent_opencode` | `117`&nbsp;(light blue) | OpenCode brand color |
 | `@sidebar_color_agent_hermes`   | `180`&nbsp;(gold)       | Hermes brand color   |
+| `@sidebar_color_agent_pi`       | `109`&nbsp;(teal)       | pi brand color       |
 
 ## Text colors
 
